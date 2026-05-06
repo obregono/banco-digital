@@ -1,12 +1,15 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+// Borramos la importación de RouterOutlet porque no lo estamos usando ahora
+import { RegistroBanco } from './registro-banco/registro-banco'; 
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true,
+  // Quitamos RouterOutlet de este arreglo de abajo:
+  imports: [RegistroBanco], 
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
-export class App {
-  protected readonly title = signal('banco-digital');
+export class AppComponent {
+  title = 'banco-digital';
 }

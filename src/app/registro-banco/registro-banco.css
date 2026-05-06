@@ -1,0 +1,48 @@
+.contenedor-formulario {
+  max-width: 400px;
+  margin: 2rem auto;
+  font-family: sans-serif;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+input {
+  padding: 8px;
+  font-size: 16px;
+  margin-top: 4px;
+}
+
+.check {
+  flex-direction: row;
+  align-items: center;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+button {
+  padding: 10px;
+  background-color: #0056b3;
+  color: white;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+}
+
+button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+.mensaje-envio {
+  color: #0056b3;
+  font-weight: bold;
+  text-align: center;
+}
